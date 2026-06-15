@@ -1,0 +1,6 @@
+# Conda / Python virtual environments
+.env/
+
+# Python cache
+__pycache__/
+*.py[cod]
